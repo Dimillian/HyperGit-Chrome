@@ -1,5 +1,7 @@
 # HyperGit Quick Switcher
 
+![HyperGit image](image.png)
+
 Cmd+K to search and open your GitHub repositories from any page. Caches repos locally for instant results.
 
 ## Features
